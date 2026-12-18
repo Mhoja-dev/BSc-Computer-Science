@@ -1,0 +1,459 @@
+/* =================================
+   HOSPITAL MANAGEMENT SYSTEM
+   MAIN STYLESHEET
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f3f8;
+    min-height: 100vh;
+    color: #25213a;
+}
+/* LOGIN PAGE */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #54247f, #8050aa);
+}
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+.login-logo {
+    width: 70px;
+    height: 70px;
+    background: #6c35a5;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+.login-container h1 {
+    text-align: center;
+    color: #392052;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.login-subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #40364c;
+}
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #ddd5e7;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.form-group input:focus {
+    border-color: #6c35a5;
+    box-shadow: 0 0 0 3px rgba(108, 53, 165, 0.12);
+}
+.login-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #6c35a5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-button:hover {
+    background: #51267f;
+}
+.login-footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    margin-top: 25px;
+}
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 30px 22px;
+    }
+    .login-container h1 {
+        font-size: 22px;
+    }
+}
+/* LOGIN NOTIFICATION MESSAGES */
+.alert-error {
+    background: #fde8e8;
+    color: #b42318;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.alert-success {
+    background: #e5f7ed;
+    color: #187a42;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* =================================
+   ADMIN DASHBOARD STYLES
+================================= */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f3f8;
+}
+/* SIDEBAR */
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: #54247f;
+    color: #ffffff;
+    padding: 22px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    transition: 0.3s ease;
+}
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 8px 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.brand-logo {
+    width: 43px;
+    height: 43px;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #54247f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+.sidebar-brand h2 {
+    font-size: 17px;
+}
+.sidebar-brand small {
+    color: #ded0eb;
+    font-size: 11px;
+}
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #54247f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.sidebar-user strong,
+.sidebar-user small {
+    display: block;
+}
+.sidebar-user small {
+    color: #ded0eb;
+    margin-top: 4px;
+}
+.menu-heading {
+    color: #cbb7df;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 22px 10px 10px;
+}
+.menu-link {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 12px;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+.menu-link span {
+    margin-right: 10px;
+}
+.menu-link:hover,
+.menu-link.active {
+    background: rgba(255,255,255,0.18);
+}
+.menu-link.disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+.sidebar-footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 20px 5px 5px;
+    color: #d6c6e5;
+    font-size: 11px;
+    line-height: 1.8;
+}
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+.topbar {
+    min-height: 85px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    gap: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.hamburger {
+    background: #6c35a5;
+    color: #ffffff;
+    border: none;
+    padding: 11px 14px;
+    border-radius: 7px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.topbar-title h2 {
+    font-size: 20px;
+    color: #392052;
+}
+.topbar-title p {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+.topbar-date {
+    margin-left: auto;
+    color: #54247f;
+    font-size: 13px;
+    font-weight: 600;
+}
+/* DASHBOARD CONTENT */
+.dashboard-content {
+    padding: 30px;
+}
+.welcome-section {
+    margin-bottom: 25px;
+}
+.welcome-section h1 {
+    color: #392052;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.welcome-section p {
+    color: #888;
+    font-size: 14px;
+}
+/* STATISTICS */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.stat-card {
+    background: #172554;
+    color: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(23,37,84,0.12);
+    transition: 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+.stat-icon {
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+.stat-card p {
+    font-size: 14px;
+    color: #dbe4ff;
+}
+.stat-card h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+.stat-card small {
+    font-size: 11px;
+    color: #c4cde5;
+}
+/* SYSTEM OVERVIEW */
+.dashboard-panel {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+.dashboard-panel h2 {
+    color: #392052;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+.dashboard-panel p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+.system-status {
+    margin-top: 20px;
+    color: #187a42;
+    font-size: 13px;
+    font-weight: 600;
+}
+.status-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #22a35a;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+/* RESPONSIVE DASHBOARD */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 230px;
+    }
+    .dashboard-content {
+        padding: 20px 15px;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .topbar {
+        padding: 12px;
+        gap: 10px;
+    }
+    .topbar-title h2 {
+        font-size: 16px;
+    }
+    .topbar-date {
+        font-size: 10px;
+    }
+}
+@media (min-width: 769px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+/* PROFESSIONAL SIDEBAR DRAWER */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 270px;
+    z-index: 1001;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    box-shadow: 5px 0 25px rgba(0,0,0,0.15);
+}
+.sidebar.sidebar-open {
+    transform: translateX(0);
+}
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 15, 30, 0.5);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+.sidebar-overlay.overlay-active {
+    opacity: 1;
+    visibility: visible;
+}
+.main-content {
+    width: 100%;
+    min-height: 100vh;
+}
+@media (max-width: 480px) {
+    .sidebar {
+        width: 260px;
+    }
+}
+/* =====================================
+   HOSPITAL MANAGEMENT SYSTEM BRANDING
+===================================== */
+.system-brand {
+    width: 100%;
+    text-align: center;
+    padding: 30px 15px 25px;
+    margin-bottom: 25px;
+}
+.system-brand h1 {
+    color: #673AB7;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.system-brand p {
+    color: #77718A;
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+.brand-line {
+    width: 100px;
+    height: 4px;
+    background: #673AB7;
+    border-radius: 10px;
+    margin: 18px auto 0;
+}
+@media (max-width: 600px) {
+    .system-brand h1 {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+    .system-brand p {
+        font-size: 12px;
+    }
+}

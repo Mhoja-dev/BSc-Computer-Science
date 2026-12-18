@@ -1,0 +1,10 @@
+{
+    "name": "hospital/management-system",
+    "description": "Hospital Management System",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "^7.2"
+    }
+}
+
